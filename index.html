@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FarmConnect | Direct Farmer-to-Consumer Marketplace</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div class="logo-text">Farm<span>Connect</span></div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#csr">CSR</a></li>
+                    <li><a href="#platform">Platform</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="btn btn-outline" id="loginBtn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button class="btn btn-primary" id="registerBtn">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Direct Farmer-to-Consumer Marketplace</h1>
+                <p>Connecting farmers directly with consumers for fair pricing, reduced waste, and sustainable growth in animal husbandry and poultry.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" id="joinAsFarmer">
+                        <i class="fas fa-tractor"></i> Join as Farmer
+                    </button>
+                    <button class="btn btn-secondary btn-large" id="joinAsBuyer">
+                        <i class="fas fa-shopping-cart"></i> Join as Buyer
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title">About FarmConnect</h2>
+            <p class="section-subtitle">We're revolutionizing animal husbandry and poultry marketing by creating a direct farmer-to-consumer link using modern technology and cooperative support.</p>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Bridging the Gap Between Farmers and Consumers</h2>
+                    <p>Our platform eliminates middlemen exploitation, reduces wastage through cold chain infrastructure, and provides training for quality certification and branding.</p>
+                    <p>We empower farmers with fair pricing, direct market access, and the tools they need to thrive in today's competitive agricultural landscape.</p>
+                    
+                    <div class="stats">
+                        <div class="stat">
+                            <i class="fas fa-users"></i>
+                            <h3>5,000+</h3>
+                            <p>Farmers Connected</p>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-percentage"></i>
+                            <h3>85%</h3>
+                            <p>Reduced Wastage</p>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-chart-line"></i>
+                            <h3>40%</h3>
+                            <p>Income Increase</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1589923189621-c0d0cba193f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Farmer with livestock">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section products" id="products">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <p class="section-subtitle">Fresh, high-quality animal husbandry and poultry products delivered directly from farmers to your doorstep.</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1566476442388-8c6f6aff5c6c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Fresh Milk">
+                    </div>
+                    <div class="product-content">
+                        <h3>Fresh Milk & Dairy</h3>
+                        <p>Pure, unadulterated milk and dairy products directly from local farmers.</p>
+                        <button class="btn btn-outline">Explore Products</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1604503468506-a8da13d82791?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Farm Fresh Eggs">
+                    </div>
+                    <div class="product-content">
+                        <h3>Farm Fresh Eggs</h3>
+                        <p>Nutritious eggs from free-range chickens raised in natural environments.</p>
+                        <button class="btn btn-outline">Explore Products</button>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558036117-15e82a2c9a9a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Quality Meat">
+                    </div>
+                    <div class="product-content">
+                        <h3>Quality Meat</h3>
+                        <p>Fresh, hygienic meat products with full traceability from farm to table.</p>
+                        <button class="btn btn-outline">Explore Products</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive solutions to support farmers and ensure quality products for consumers.</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Digital Marketplace</h3>
+                    <p>Mobile app and web platform connecting farmers directly with consumers, retailers, and exporters.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>Training & Certification</h3>
+                    <p>Comprehensive training on branding, packaging, and FSSAI/ISO certification processes.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-truck"></i>
+                    <h3>Cold Chain Logistics</h3>
+                    <p>Village collection centers with cold storage and refrigerated transport to reduce wastage.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>Market Linkages</h3>
+                    <p>Direct connections to retailers, exporters, and institutional buyers for better pricing.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Sustainability Support</h3>
+                    <p>Guidance on sustainable practices and access to organic and antibiotic-free markets.</p>
+                </div>
+                
+                <div class="service-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Data Analytics</h3>
+                    <p>Market insights and demand forecasting to help farmers make informed decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CSR Section -->
+    <section class="section csr" id="csr">
+        <div class="container">
+            <h2 class="section-title">Corporate Social Responsibility</h2>
+            <p class="section-subtitle">Our commitment to empowering rural communities and promoting sustainable agriculture.</p>
+            
+            <div class="csr-content">
+                <div class="csr-text">
+                    <h2>Making a Difference Together</h2>
+                    <p>Our CSR initiatives focus on empowering rural communities, promoting sustainable agriculture, and ensuring food security for all.</p>
+                    
+                    <div class="csr-initiatives">
+                        <div class="initiative">
+                            <i class="fas fa-users"></i>
+                            <div class="initiative-content">
+                                <h4>Community Development</h4>
+                                <p>Establishing village resource centers and training programs for women and youth.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="initiative">
+                            <i class="fas fa-heartbeat"></i>
+                            <div class="initiative-content">
+                                <h4>Animal Healthcare</h4>
+                                <p>Mobile veterinary clinics and subsidized healthcare services for livestock.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="initiative">
+                            <i class="fas fa-recycle"></i>
+                            <div class="initiative-content">
+                                <h4>Environmental Sustainability</h4>
+                                <p>Promoting waste management and renewable energy solutions in farming.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-secondary" id="partnerWithUs">
+                        <i class="fas fa-handshake"></i> Partner With Us
+                    </button>
+                </div>
+                
+                <div class="csr-form">
+                    <h3>CSR Partnership Inquiry</h3>
+                    <form id="csrForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Organization Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Partnership Type</option>
+                                <option value="financial">Financial Support</option>
+                                <option value="infrastructure">Infrastructure Development</option>
+                                <option value="training">Training Programs</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-secondary">Submit Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Section -->
+    <section class="section platform" id="platform">
+        <div class="container">
+            <h2 class="section-title">Our Digital Platform</h2>
+            <p class="section-subtitle">Experience the future of agricultural marketing with our innovative digital solutions.</p>
+            
+            <div class="platform-content">
+                <div class="platform-features">
+                    <div class="feature">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="feature-text">
+                            <h4>Direct Marketplace</h4>
+                            <p>Farmers can list products and connect directly with buyers through our user-friendly platform.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <div class="feature-text">
+                            <h4>Fair Pricing & Payments</h4>
+                            <p>Transparent pricing and secure digital payment systems ensure fair compensation for farmers.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="feature-text">
+                            <h4>Logistics Tracking</h4>
+                            <p>Real-time tracking of products from farm to consumer with our integrated logistics system.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature">
+                        <i class="fas fa-certificate"></i>
+                        <div class="feature-text">
+                            <h4>Quality Certification</h4>
+                            <p>Digital certification and quality assurance for all products with full traceability.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="platform-demo">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Platform Demo">
+                    <div class="demo-overlay">
+                        <h3>Experience Our Platform</h3>
+                        <p>See how our digital solutions are transforming agricultural marketing</p>
+                        <button class="btn btn-primary" id="viewDemo">View Demo</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Users Say</h2>
+            <p class="section-subtitle">Hear from farmers and consumers who have benefited from our platform.</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>FarmConnect has transformed my dairy business. I now get fair prices for my milk and have direct access to customers without any middlemen.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Rajesh Kumar">
+                        </div>
+                        <div class="author-info">
+                            <h4>Rajesh Kumar</h4>
+                            <p>Dairy Farmer, Punjab</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>As a restaurant owner, I appreciate the consistent quality and traceability of products from FarmConnect. My customers love the fresh ingredients.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Priya Sharma">
+                        </div>
+                        <div class="author-info">
+                            <h4>Priya Sharma</h4>
+                            <p>Restaurant Owner, Delhi</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>The training programs helped me understand quality standards and branding. My poultry products now fetch premium prices in the market.</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" alt="Anil Patel">
+                        </div>
+                        <div class="author-info">
+                            <h4>Anil Patel</h4>
+                            <p>Poultry Farmer, Gujarat</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in touch with us to learn more about our services or partnership opportunities.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Let's Connect</h2>
+                    <p>We're here to help farmers and consumers connect directly. Reach out to us with any questions or partnership inquiries.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Head Office</h4>
+                                <p>123 Agriculture Street, Farming District, India</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@farmconnect.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="logo-text">Farm<span>Connect</span></div>
+                    </div>
+                    <p>Connecting farmers directly with consumers for a sustainable agricultural future.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="#products"><i class="fas fa-chevron-right"></i> Products</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#csr"><i class="fas fa-chevron-right"></i> CSR</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Digital Marketplace</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Training Programs</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cold Chain Solutions</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Quality Certification</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Market Linkages</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get updates on our initiatives and new features.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email Address">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 FarmConnect. All rights reserved. | Designed with <i class="fas fa-heart"></i> for Farmers</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to FarmConnect</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group form-options">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="switchToRegister">Register here</a></p>
+        </div>
+    </div>
+
+    <!-- Registration Modal -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Join FarmConnect</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <select required>
+                        <option value="">Select User Type</option>
+                        <option value="farmer">Farmer/Producer</option>
+                        <option value="buyer">Buyer/Consumer</option>
+                        <option value="retailer">Retailer</option>
+                        <option value="exporter">Exporter</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" placeholder="Confirm Password" required>
+                </div>
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required> I agree to the <a href="#">Terms & Conditions</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="switchToLogin">Login here</a></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
